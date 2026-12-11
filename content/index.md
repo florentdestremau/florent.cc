@@ -1,13 +1,13 @@
 ---
 title: Florent Destremau
-description: Je suis Florent Destremau, CTO & Lead Dev freelance — Symfony/PHP, React.
+description: Je suis Florent Destremau, Software Engineer chez Mistral AI.
 ---
 
 # Bonjour !
 
 <article>
 
-CTO et développeur freelance, j’accompagne les projets web avec une approche **pragmatique et orientée business**. Fort de **12 ans d’expérience** dont 10 à co-construire [Windoo](https://windoo.fr), je transforme les enjeux métiers en solutions techniques **performantes et scalables** (Symfony/PHP, React, Hotwire).
+Software Engineer chez [Mistral AI](https://mistral.ai), j’ai passé **12 ans** sur des projets web, dont 10 à co-construire [Windoo](https://windoo.fr), en apportant une approche **pragmatique et orientée business**. J’y ai transformé des enjeux métiers en solutions techniques **performantes et scalables** (Symfony/PHP, React, Hotwire).
 
 **Mon expertise** :
 Allier **vision produit**, **leadership technique** et **exécution hands-on** pour livrer des applications à fort impact utilisateur et organisationnel.
